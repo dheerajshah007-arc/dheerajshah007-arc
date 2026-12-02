@@ -37,11 +37,13 @@ A full-stack civic issue-reporting platform that enables citizens to report loca
 
 [View Project on GitHub](https://github.com/dheerajshah007-arc/Smart-City-Issue-Reporting-System-)
 
-**2. PayPal Payment Processing System**
+**2. PayPal Payment Integrated Processing System**
 
-Worked on a microservices-based payment processing project during my 2-month internship at HulkHire Tech, focusing on payment lifecycle management and PayPal integration.
+Microservices-based payment processing project built during my 2-month internship at HulkHire Tech, covering payment lifecycle management and PayPal integration. Includes service discovery with Eureka and Docker Compose setup. Credit and details are in the repo README.
 
-**Technologies:** Java · Spring Boot · MySQL · REST APIs · PayPal
+**Tech Stack:** Java · Spring Boot · MySQL · REST APIs · PayPal API · Eureka · Docker
+
+[View Project on GitHub](https://github.com/dheerajshah007-arc/PayPal-Payment-Integrated-Processing-System)
 
 ---
 
