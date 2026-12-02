@@ -21,9 +21,9 @@ I'm a Computer Science graduate and PG-DAC professional interested in building b
 
 **Frontend:** HTML, CSS, JavaScript, React
 
-**Database:** MySQL, MongoDB
+**Database:** MySQL
 
-**Tools:** Git, GitHub, Maven, Postman, Spring Tool Suite
+**Tools:** Git, GitHub, Maven, Postman, Spring Tool Suite,Docker
 
 ---
 
